@@ -98,7 +98,7 @@ body {
     position: relative;
     z-index: 2;
     max-width: 900px;
-    margin: 0 auto 72px;
+    margin: 0 auto 36px;
     text-align: center;
 }
 
@@ -145,6 +145,33 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.12);
     font-size: 12.5px;
     color: #e6eaef;
+}
+
+.top-map-banner {
+    position: relative;
+    z-index: 2;
+    max-width: 1140px;
+    margin: 0 auto 56px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: rgba(18, 21, 26, 0.9);
+    border: 1px solid rgba(255, 123, 109, 0.35);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+}
+
+.top-map-title {
+    padding: 16px 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.top-map-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 .route-line {
@@ -515,7 +542,7 @@ footer {
 
 <main class="map-canvas">
     <header class="hero" id="baslangic">
-        <div class="badge"> Kanuni Sultan Süleyman'ın Avrupa Seferleri Güzergâhı</div>
+        <div class="badge">TÜBİTAK 2204-A • Kanuni Sultan Süleyman'ın Avrupa Seferleri Güzergâhı</div>
         <h1>Haramidere &amp; Beylikdüzü Sefer Hattı</h1>
         <p>
             İstanbul Çıkışı: Küçükçekmece – Avcılar – Haramidere – Beylikdüzü – Büyükçekmece Hattı.
@@ -527,6 +554,11 @@ footer {
             <span class="meta-chip">13 Büyük Sefer (1521–1566)</span>
         </div>
     </header>
+
+    <section class="top-map-banner" aria-label="Güzergâh Haritası">
+        <h2 class="top-map-title">Güzergâh Haritası</h2>
+        <img src="images/Güzergah-harita.jpeg" alt="Güzergâh Haritası">
+    </section>
 
     <section class="route-line">
         <article class="stop left endpoint">
@@ -799,4 +831,5 @@ modal.addEventListener("click", (e) => {
 });
 </script>
 </body>
+</html>
 </html>
